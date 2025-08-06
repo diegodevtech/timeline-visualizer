@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background: linear-gradient(to right, white, #BBB);
+  background-clip: text;  
+}
+main.app {
+  padding: 2rem;
+}
+header {
+  margin-bottom: 1rem;
+}
+.nice-heading{
+  color: transparent;
+  background: linear-gradient(to right, red, blue);
+  background-clip: text;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.animate-gradient {
+  background-size: 300%;
+  -webkit-animation: animatedgradient 6s ease infinite alternate;
+  -moz-animation: animatedgradient 6s ease infinite alternate;
+  animation: animatedgradient 6s ease infinite alternate;
+}
+
+@keyframes animatedgradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}

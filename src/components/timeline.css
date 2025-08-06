@@ -1,0 +1,36 @@
+.timeline-container {
+  padding: 1rem;
+  overflow-x: auto;
+}
+.zoom-controls {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+.timeline {
+  position: relative;
+  border-top: 2px solid #ccc;
+}
+.timeline-lane {
+  position: relative;
+  height: 40px;
+  margin-bottom: 8px;
+}
+.timeline-item {
+  position: absolute;
+  background: #007bff;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 14px;
+}
+.timeline-item input {
+  width: 100%;
+  padding: 2px;
+  font-size: 14px;
+}

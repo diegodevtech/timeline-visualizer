@@ -1,0 +1,41 @@
+body {
+  background: linear-gradient(to right, #fff, #bbb) text;
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+main.app {
+  padding: 2rem;
+}
+
+header {
+  margin-bottom: 1rem;
+}
+
+.nice-heading {
+  color: #0000;
+  background: linear-gradient(to right, red, #00f) text;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.animate-gradient {
+  background-size: 300%;
+  animation: 6s infinite alternate animatedgradient;
+}
+
+@keyframes animatedgradient {
+  0% {
+    background-position: 0%;
+  }
+
+  50% {
+    background-position: 100%;
+  }
+
+  100% {
+    background-position: 0%;
+  }
+}
+/*# sourceMappingURL=timeline.4a5519d3.css.map */

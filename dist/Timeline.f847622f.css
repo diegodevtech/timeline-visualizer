@@ -1,0 +1,42 @@
+.timeline-container {
+  padding: 1rem;
+  overflow-x: auto;
+}
+
+.zoom-controls {
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .5rem;
+  display: flex;
+}
+
+.timeline {
+  border-top: 2px solid #ccc;
+  position: relative;
+}
+
+.timeline-lane {
+  height: 40px;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.timeline-item {
+  color: #fff;
+  cursor: pointer;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  background: #007bff;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 14px;
+  position: absolute;
+  overflow: hidden;
+}
+
+.timeline-item input {
+  width: 100%;
+  padding: 2px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=Timeline.f847622f.css.map */
